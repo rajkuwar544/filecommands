@@ -1,0 +1,339 @@
+Cloud Computing – Easy Viva Notes
+What is Cloud Computing?
+
+Cloud Computing means using computer resources (servers, storage, software, databases, networking) through the internet instead of using your own computer hardware.
+
+Example:
+
+Instead of storing files only on your laptop → store them on cloud like Google Drive.
+Instead of buying powerful servers → rent them from cloud companies.
+Key Cloud Computing Terminologies
+1. Cloud
+
+A network of remote servers available on the internet.
+
+Easy definition:
+
+“Using services over the internet instead of your own computer.”
+
+2. Server
+
+A powerful computer that provides services/data to users.
+
+Example:
+
+Website hosting server
+Database server
+3. Client
+
+The user or device using the service.
+
+Example:
+
+Your laptop or mobile accessing a website.
+4. Data Center
+
+A building containing many servers.
+
+Cloud companies like:
+
+Amazon Web Services (AWS)
+Microsoft Azure
+
+have huge data centers worldwide.
+
+Types of Cloud Deployment
+1. Public Cloud
+
+Cloud services available to everyone over internet.
+
+Example:
+
+AWS
+Azure
+Advantage:
+
+Cheap and easy to use.
+
+2. Private Cloud
+
+Cloud used by only one organization.
+
+Example:
+
+Bank’s internal cloud system.
+
+Advantage:
+
+More security.
+
+3. Hybrid Cloud
+
+Combination of public + private cloud.
+
+Example:
+
+Sensitive data in private cloud and website in public cloud.
+
+Cloud Service Models
+1. IaaS – Infrastructure as a Service
+
+Cloud provider gives:
+
+Virtual machines
+Storage
+Networking
+
+User manages:
+
+OS
+Applications
+Example:
+
+AWS EC2
+
+Easy line for viva:
+
+“Renting virtual computers from cloud.”
+
+2. PaaS – Platform as a Service
+
+Cloud provider gives:
+
+Platform to develop applications
+
+No need to manage hardware.
+
+Example:
+
+Google App Engine
+
+Easy line:
+
+“Platform for developers to build apps.”
+
+3. SaaS – Software as a Service
+
+Software available directly through browser.
+
+Examples:
+Gmail
+Google Docs
+Zoom
+Easy line:
+
+“Using software online without installation.”
+
+Virtualization
+What is Virtualization?
+
+Running multiple virtual computers on one physical computer.
+
+Example:
+
+One server can run:
+
+Linux VM
+Windows VM
+Ubuntu VM
+Benefit:
+
+Better resource utilization.
+
+Virtual Machine (VM)
+
+A software-based computer.
+
+Example:
+
+In AWS you create EC2 instance → it acts like a real computer.
+
+Scalability
+
+Ability to increase/decrease resources when needed.
+
+Example:
+
+Website traffic increases → cloud adds more servers.
+
+Elasticity
+
+Automatic scaling based on demand.
+
+Easy difference:
+Scalability = manual/planned increase
+Elasticity = automatic increase/decrease
+Pay-As-You-Go
+
+You pay only for resources you use.
+
+Like electricity bill.
+
+Load Balancer
+
+Distributes traffic among multiple servers.
+
+Benefit:
+
+Prevents server overload.
+
+Cloud Storage
+
+Storage available on internet.
+
+Examples:
+Google Drive
+AWS S3
+Database in Cloud
+
+Databases hosted on cloud servers.
+
+Example:
+
+AWS RDS
+
+Different Cloud Platforms
+1. CAE – Common App Environment / Cloud Application Environment
+
+(Depending on syllabus, CAE may refer to Cloud Application Environment.)
+
+What is CAE?
+
+Environment/platform used to develop and run cloud applications.
+
+Features:
+App deployment
+Resource management
+Scalability
+Cloud hosting
+Easy viva line:
+
+“CAE provides environment for building and running cloud applications.”
+
+2. AWS – Amazon Web Services
+
+AWS Official Website
+
+Most popular cloud platform by Amazon.
+
+Important AWS Services
+1. EC2
+
+Virtual machine service.
+
+Easy line:
+
+“EC2 is used to create virtual servers.”
+
+2. S3
+
+Cloud storage service.
+
+Easy line:
+
+“S3 stores files in cloud.”
+
+3. Lambda
+
+Runs code without managing servers.
+
+Easy line:
+
+“Serverless computing service.”
+
+4. RDS
+
+Managed database service.
+
+5. IAM
+
+Identity and access management.
+
+Used for:
+
+User permissions
+Security
+Advantages of AWS
+Highly scalable
+Secure
+Pay only for usage
+Many services available
+3. Microsoft Azure
+
+Microsoft Azure
+
+Cloud platform by Microsoft.
+
+Important Azure Services
+1. Azure Virtual Machines
+
+Used to create VMs.
+
+2. Azure Blob Storage
+
+Cloud storage service.
+
+3. Azure Functions
+
+Serverless computing.
+
+4. Azure SQL Database
+
+Managed database service.
+
+Advantages of Azure
+Good integration with Windows
+Strong enterprise support
+Secure and scalable
+AWS vs Azure (Easy Comparison)
+Feature	AWS	Azure
+Company	Amazon	Microsoft
+Popularity	Most popular	Second most popular
+Best for	General cloud services	Microsoft-based companies
+VM Service	EC2	Azure VM
+Storage	S3	Blob Storage
+Benefits of Cloud Computing
+No need to buy expensive hardware
+Access from anywhere
+Scalable
+Backup and recovery
+High availability
+Cost effective
+Disadvantages
+Internet required
+Security concerns
+Downtime possible
+Vendor dependency
+Important Viva Questions
+What is cloud computing?
+
+Using computing services over internet.
+
+What is virtualization?
+
+Creating virtual machines from one physical machine.
+
+Difference between IaaS, PaaS, SaaS?
+Type	User gets
+IaaS	Infrastructure
+PaaS	Development platform
+SaaS	Ready software
+What is EC2?
+
+AWS virtual server service.
+
+What is S3?
+
+AWS cloud storage service.
+
+What is scalability?
+
+Increasing/decreasing resources based on need.
+
+Difference between scalability and elasticity?
+Scalability	Elasticity
+Manual/planned	Automatic
+Long-term	Real-time
+What is pay-as-you-go?
+
+Pay only for resources used.

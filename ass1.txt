@@ -1,0 +1,57 @@
+
+
+STEP 2 — Copy PEM Key to VM1
+scp -i "C:\Users\YOURNAME\mykey.pem" "C:\Users\YOURNAME\mykey.pem" ubuntu@VM1_PUBLIC_IP:/home/ubuntu/
+
+STEP 3 — Login to VM1
+ssh -i "C:\Users\Aradhya\mykey.pem" ubuntu@VM1_PUBLIC_IP
+
+STEP 4
+ chmod 400 v_key.pem
+
+ STEP 5 — Create File in VM1
+touch file1.txt
+echo "Hello from VM1" > file1.txt
+cat file1.txt
+
+STEP 6 — Transfer File From VM1 to VM2
+scp -i mykey.pem file1.txt ubuntu@VM2_PUBLIC_IP:/home/ubuntu/
+
+STEP 7 — Type YES
+Type-     exit
+STEP 8 — Verify in VM2
+Now login VM2 from Windows PowerShell:
+ssh -i "C:\Users\Aradhya\mykey.pem" ubuntu@184.72.194.80
+
+step-9
+ls
+
+step-10You should see:
+file1.txt
+
+step-11 Output:
+Hello from VM1
+
+
+ass-3
+sudo yum update -y
+sudo yum install httpd -y
+sudo systemctl start httpd
+sudo systemctl enable httpd
+cd /var/www/html
+sudo nano index.html
+ctrl+x then y then enter
+http://public ipv4 open in browser
+
+ass-5
+sudo yum update -y
+uname -a
+
+ass-8
+git clone https://github.com/rajkuwar544/ass8.git
+
+cd .\ass8\
+
+npm i
+
+npm run dev
